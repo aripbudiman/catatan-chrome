@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Catatan Cepat</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="app">
+    <div class="tabbar">
+      <div class="tabs" id="tabs"></div>
+      <div class="pm">
+        <button id="add" title="Tambah folder">+</button><span>/</span><button id="del" title="Hapus folder aktif">-</button>
+      </div>
+      <button id="splitAll" class="hbtn" title="Split: tambah panel konten">
+        <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><rect x="1" y="2" width="12" height="10" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><line x1="7" y1="2" x2="7" y2="12" stroke="currentColor" stroke-width="1.5"/></svg>
+      </button>
+      <button id="pin" class="hbtn" title="Selalu di atas (buka jendela mengambang)">&#128204;</button>
+      <button id="openTab" class="hbtn" title="Buka di tab baru">&#8599;</button>
+    </div>
+
+    <div class="body" id="body"></div>
+  </div>
+  <div id="toast"></div>
+  <script src="popup.js"></script>
+</body>
+</html>
